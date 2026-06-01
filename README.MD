@@ -34,7 +34,7 @@ pip install -r requirements.txt
 # Запускаем
 python3 main.py
 
-
+```
 
 
 **тестировал на 1.10.2**
