@@ -1,0 +1,5 @@
+venv/
+test/
+dump_file1
+output.csv
+output.html
